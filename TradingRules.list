@@ -39,8 +39,8 @@ DOMAIN,mobile.eum-appdynamics.com
 #DOMAIN-SUFFIX,lpsnmedia.net,Bank
 
 # CCB HK
-DOMAIN-SUFFIX,ccb.com.hk
-DOMAIN,asia.ccb.com
+#DOMAIN-SUFFIX,ccb.com.hk
+#DOMAIN,asia.ccb.com
 
 # OKX
 DOMAIN-SUFFIX,okx.com
